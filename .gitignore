@@ -1,0 +1,10 @@
+.env
+*.pdf
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+brief.json
+brief.md
+frontend/node_modules/
+frontend/dist/
