@@ -78,6 +78,12 @@ def resume_scout(req: ResumeRequest) -> dict:
     return {"status": "done", "brief": result.get("brief")}
 
 
+if __name__ == "__main__":
+    import uvicorn
+
+    uvicorn.run("api:app", host="127.0.0.1", port=8000, reload=True, app_dir="backend")
+
+
 @app.post("/extract-resume")
 async def extract_resume(file: UploadFile = File(...)) -> dict:
     """Extract plain text from an uploaded .pdf, .txt, or .md resume/JD file."""
