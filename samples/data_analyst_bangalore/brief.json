@@ -1,0 +1,179 @@
+{
+  "summary": "Bangalore Data Analyst talent shows 76 relevant roles, with 32.9% posted in the last 7 days. Amazon leads with 4 openings, while Eurofins GSC IT DC and TE Connectivity each have 3. The outlook is Favourable.",
+  "insights": [
+    {
+      "text": "Demand is High, with 76 relevant roles and 32.9% posted in the last 7 days.",
+      "confidence": "High",
+      "n_postings": 76
+    },
+    {
+      "text": "Median annual salary is INR 1,425,000 (Q1 INR 1,100,000; Q3 INR 1,887,500), but only 10.5% of roles disclose pay.",
+      "confidence": "Medium",
+      "n_postings": 8
+    },
+    {
+      "text": "SQL leads skills demand at 9.2% share, followed by reporting and analytics at 6.6% each; skill data are partial due to truncated descriptions.",
+      "confidence": "Medium",
+      "n_postings": 76
+    }
+  ],
+  "recommendations": {
+    "job_title": "Data Analyst",
+    "salary_band": "INR 1,100,000 - 1,887,500 annual (median INR 1,425,000)",
+    "top_skills": [
+      "SQL",
+      "reporting",
+      "analytics",
+      "data validation",
+      "Python",
+      "Data Analytics",
+      "Data Science",
+      "ETL",
+      "dashboard development",
+      "data modeling"
+    ]
+  },
+  "outlook": {
+    "label": "Favourable",
+    "reason": "The Favourable outlook aligns with High demand confidence from 76 relevant roles and strong recent posting activity."
+  },
+  "run_notes": {
+    "questions_asked": [],
+    "answers": [],
+    "postings_analysed": 76,
+    "assumptions": [],
+    "api_failures": []
+  },
+  "sample_postings": [
+    {
+      "title": "Clinical Data Analyst II",
+      "company": "Labcorp",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 0,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "managing the end-to-end resolution of data discrepancies between clients (Sponsors, CROs, and Investigators) and Labcorp databases.",
+      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Kyndryl",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 0,
+      "salary": null,
+      "tech_required": [
+        "SQL",
+        "PL/SQL",
+        "Python",
+        "SAS",
+        "PySpark",
+        "cloud-based data platforms"
+      ],
+      "why_apply": "analyzing large datasets, developing risk controls, supporting regulatory reporting, automating workflows, and generating actionable insights.",
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Insight Global",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 0,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "creating diverse and inclusive environments where people can bring their full, authentic selves to work every day.",
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "AWS Data Engineer",
+      "company": "Infosys Limited",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 0,
+      "salary": null,
+      "tech_required": [
+        "AWS",
+        "AWS data services",
+        "ETL",
+        "ELT",
+        "big data technologies"
+      ],
+      "why_apply": "design, develop, and maintain scalable ETL/ELT pipelines on AWS.",
+      "url": "https://www.adzuna.in/details/6000607373?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Data Governance Lead - Workforce Intelligence (HR)",
+      "company": "Novo Nordisk",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 0,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "build the trusted data foundation that people decisions at Novo rely on.",
+      "url": "https://www.adzuna.in/details/5999963941?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Lead Data Scientist",
+      "company": "Tazapay",
+      "location": "Adugodi, Bangalore",
+      "posted_days_ago": 1,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "not stated",
+      "url": "https://www.adzuna.in/details/5998843087?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "DE&A - Core - Advanced Data Engineering - Data Testing",
+      "company": "Zensar Technologies",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 1,
+      "salary": null,
+      "tech_required": [
+        "SQL",
+        "Power BI"
+      ],
+      "why_apply": "validate complex data integrations and ensure data quality and accuracy across reporting platforms.",
+      "url": "https://www.adzuna.in/details/5998125029?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Senior Data Analyst",
+      "company": "Scripbox",
+      "location": "Richmond Town, Bangalore",
+      "posted_days_ago": 1,
+      "salary": "INR 1,100,000 - 1,800,000",
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "developing data pipelines, building insightful dashboards, and delivering actionable insights.",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Business and Growth Analyst",
+      "company": "Apna",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 1,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "not stated",
+      "url": "https://www.adzuna.in/details/5997830362?utm_medium=api&utm_source=3cccc30f"
+    },
+    {
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "company": "Schneider Electric",
+      "location": "Bangalore, Karnataka",
+      "posted_days_ago": 2,
+      "salary": null,
+      "tech_required": [
+        "not stated"
+      ],
+      "why_apply": "support the effective oversight, governance and performance management of our enterprise IT portfolio.",
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=3cccc30f"
+    }
+  ]
+}
